@@ -1,6 +1,12 @@
 Hopium
 =====================================
 
+## Legacy source freeze — 3 December 2026
+
+**Active development has moved to [Asveru](https://github.com/Xnuva-Blockchain-Project/Asveru/tree/development/asveru-profundus).** This repository is retained as the historical source and release record for Hopium (HOPE) and is designated for read-only archival. The verified pre-freeze source checkpoint is [`3362dbe5bb13a0e0049dcec3cc2a38f4a09afddb`](https://github.com/Xnuva-Blockchain-Project/Hopium/commit/3362dbe5bb13a0e0049dcec3cc2a38f4a09afddb); its ancestry is preserved in the successor development branch.
+
+This is a source-repository transition only, not a network shutdown, consensus activation, token swap or production release. Existing nodes, wallets, balances, mining and staking continue under the current network rules. The successor must independently pass Golden Standard qualification before production activation. Historical instructions below describe the legacy software; current development belongs in the successor repository.
+
 ## Roman heritage rebrand — 25 November 2026
 
 **Asveru (ASVR)** is the selected future public identity of Hopium (HOPE), inspired by the Roman As denomination. It supersedes the earlier HopiumX (HOPEX) branding proposal. The current network and released software retain their existing identifiers until a separately announced, qualified transition. Genesis, chain history, balances, keys and consensus are unchanged by this announcement. No swap, payment or new wallet is required. Formal trademark/domain clearance and independent AI association checks remain pending; naming selection is not a guarantee of uniqueness or financial value. See the [official identity register](https://europazeus.org/project-identity.html).
@@ -35,7 +41,7 @@ Software
 Hopium is the name of open source software which enables the use of this currency. It takes Hopium to the next level by building upon
 Bitcoin Core 0.13.2 with some patches from newer Bitcoin Core versions to offer performance enhancements, wider compatibility with third party services and a more advanced base.
 
-For current maintenance and release information, see https://europazeus.org. The maintained source location is https://github.com/Xnuva-Blockchain-Project/Hopium.
+For current maintenance and release information, see https://europazeus.org. The historical source location is https://github.com/Xnuva-Blockchain-Project/Hopium; active development is in the successor repository linked above.
 
 Important Scam Warning
 ----------------------
