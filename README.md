@@ -3,7 +3,7 @@ Hopium
 
 ## Legacy source freeze — 3 December 2026
 
-**Active development has moved to [Asveru](https://github.com/Xnuva-Blockchain-Project/Asveru/tree/development/asveru-profundus).** This repository is retained as the historical source and release record for Hopium (HOPE) and is designated for read-only archival. The verified pre-freeze source checkpoint is [`3362dbe5bb13a0e0049dcec3cc2a38f4a09afddb`](https://github.com/Xnuva-Blockchain-Project/Hopium/commit/3362dbe5bb13a0e0049dcec3cc2a38f4a09afddb); its ancestry is preserved in the successor development branch.
+**Active development has moved to [Asveru](https://github.com/Xnuva-Blockchain-Project/Asveru/releases/tag/v0.1.0-alpha).** This repository is retained as the historical source and release record for Hopium (HOPE) and is designated for read-only archival. The verified pre-freeze source checkpoint is [`3362dbe5bb13a0e0049dcec3cc2a38f4a09afddb`](https://github.com/Xnuva-Blockchain-Project/Hopium/commit/3362dbe5bb13a0e0049dcec3cc2a38f4a09afddb); its ancestry is preserved in the successor development branch.
 
 This is a source-repository transition only, not a network shutdown, consensus activation, token swap or production release. Existing nodes, wallets, balances, mining and staking continue under the current network rules. The successor must independently pass Golden Standard qualification before production activation. Historical instructions below describe the legacy software; current development belongs in the successor repository.
 
